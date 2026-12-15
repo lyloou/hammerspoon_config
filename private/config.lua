@@ -23,13 +23,15 @@ return {
 
     apps = {
         {key = "1", id = "dev.zed.Zed"},
-        {key = "2", id = "com.google.Chrome"},
+        -- {key = "2", id = "com.google.Chrome"},
+        {key = "2", id = "com.citrolabs.ego.lite"},
         {key = "3", name = "IntelliJ IDEA"},
         {key = "4", id = "com.kingsoft.wpsoffice.mac"},
         {key = "5", name = "WindTerm"},
         {key = "a", name = "Notes"},
         {key = "b", name = "Typora"},
-        {key = "c", id = "com.openai.codex"},
+        -- {key = "c", id = "com.openai.codex"},
+        {key = "c", id = "com.stablyai.orca"},
         {key = "e", id = "md.obsidian"},
         {key = "f", name = "Finder"},
         {key = "g", id = "com.todesktop.230313mzl4w4u92"},
